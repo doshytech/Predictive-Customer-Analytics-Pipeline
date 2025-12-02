@@ -1,4 +1,4 @@
-## 🔎 Project: Predictive Customer Analysis Pipeline
+## Predictive Customer Analysis Pipeline
 
 ### 1. Introduction
 
